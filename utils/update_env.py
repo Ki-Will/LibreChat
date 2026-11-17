@@ -3,6 +3,8 @@ import re
 import argparse
 import sys
 
+import utils.transport
+import utils.session
 """
 This script updates environment variables in a .env file with values from the local environment.
 Specifically, it looks for variables set to "GET_FROM_LOCAL_ENV" in the input .env file and replaces them
